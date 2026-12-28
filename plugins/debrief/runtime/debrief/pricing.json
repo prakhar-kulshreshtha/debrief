@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-24",
+  "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "unit": "US dollars per million tokens",
+  "notes": [
+    "Rates are copied from the source page on the as_of date. Prices change: replace this file, or point DEBRIEF_PRICING at your own copy.",
+    "match is a Claude API model id. It also matches that id followed by a -YYYYMMDD snapshot date or a [..] context suffix, and nothing else.",
+    "Ids confirmed on the models overview page or in real transcripts: claude-fable-5-2, claude-opus-5-6, claude-sonnet-5-6, claude-haiku-5-5, claude-fable-5-1, claude-opus-5-5, claude-sonnet-5-5. The others follow the documented claude-<line>-<version> naming; a wrong id never matches, so it can only show n/a.",
+    "fast holds fast-mode input and output prices; cache prices keep their ratio to input. tiers holds the prices for prompts longer than above_prompt_tokens, counting cache reads and writes.",
+    "Bedrock and Google-managed deployments have their own price lists and model ids and are not covered here."
+  ],
+  "models": [
+    {"match": "claude-fable-5-2", "name": "Claude Fable 5.2", "input": 8, "output": 40, "cache_write_5m": 10, "cache_write_1h": 16, "cache_read": 0.2, "fast": {"input": 16, "output": 80}},
+    {"match": "claude-mythos-5-2", "name": "Claude Mythos 5.2", "input": 8, "output": 40, "cache_write_5m": 10, "cache_write_1h": 16, "cache_read": 0.2, "fast": {"input": 16, "output": 80}},
+    {"match": "claude-fable-5-1", "name": "Claude Fable 5.1", "input": 10, "output": 50, "cache_write_5m": 12.5, "cache_write_1h": 20, "cache_read": 0.25},
+    {"match": "claude-mythos-5-1", "name": "Claude Mythos 5.1", "input": 10, "output": 50, "cache_write_5m": 12.5, "cache_write_1h": 20, "cache_read": 0.25},
+    {"match": "claude-fable-5", "name": "Claude Fable 5", "input": 10, "output": 50, "cache_write_5m": 12.5, "cache_write_1h": 20, "cache_read": 1},
+    {"match": "claude-mythos-5", "name": "Claude Mythos 5", "input": 10, "output": 50, "cache_write_5m": 12.5, "cache_write_1h": 20, "cache_read": 1},
+    {"match": "claude-opus-5-6", "name": "Claude Opus 5.6", "input": 4, "output": 20, "cache_write_5m": 5, "cache_write_1h": 8, "cache_read": 0.2, "fast": {"input": 8, "output": 40}},
+    {"match": "claude-opus-5-5", "name": "Claude Opus 5.5", "input": 4, "output": 20, "cache_write_5m": 5, "cache_write_1h": 8, "cache_read": 0.2, "fast": {"input": 8, "output": 40}},
+    {"match": "claude-opus-5", "name": "Claude Opus 5", "input": 5, "output": 25, "cache_write_5m": 6.25, "cache_write_1h": 10, "cache_read": 0.5, "fast": {"input": 10, "output": 50}},
+    {"match": "claude-opus-4-8", "name": "Claude Opus 4.8", "input": 5, "output": 25, "cache_write_5m": 6.25, "cache_write_1h": 10, "cache_read": 0.5},
+    {"match": "claude-opus-4-7", "name": "Claude Opus 4.7", "input": 5, "output": 25, "cache_write_5m": 6.25, "cache_write_1h": 10, "cache_read": 0.5},
+    {"match": "claude-opus-4-6", "name": "Claude Opus 4.6", "input": 5, "output": 25, "cache_write_5m": 6.25, "cache_write_1h": 10, "cache_read": 0.5},
+    {"match": "claude-opus-4-5", "name": "Claude Opus 4.5", "input": 5, "output": 25, "cache_write_5m": 6.25, "cache_write_1h": 10, "cache_read": 0.5},
+    {"match": "claude-opus-4-1", "name": "Claude Opus 4.1", "input": 15, "output": 75, "cache_write_5m": 18.75, "cache_write_1h": 30, "cache_read": 1.5},
+    {"match": "claude-opus-4", "name": "Claude Opus 4", "input": 15, "output": 75, "cache_write_5m": 18.75, "cache_write_1h": 30, "cache_read": 1.5},
+    {"match": "claude-sonnet-5-6", "name": "Claude Sonnet 5.6", "input": 2, "output": 10, "cache_write_5m": 2.5, "cache_write_1h": 4, "cache_read": 0.1},
+    {"match": "claude-sonnet-5-5", "name": "Claude Sonnet 5.5", "input": 2, "output": 10, "cache_write_5m": 2.5, "cache_write_1h": 4, "cache_read": 0.1},
+    {"match": "claude-sonnet-5", "name": "Claude Sonnet 5", "input": 2, "output": 10, "cache_write_5m": 2.5, "cache_write_1h": 4, "cache_read": 0.2},
+    {"match": "claude-sonnet-4-6", "name": "Claude Sonnet 4.6", "input": 3, "output": 15, "cache_write_5m": 3.75, "cache_write_1h": 6, "cache_read": 0.3},
+    {"match": "claude-sonnet-4-5", "name": "Claude Sonnet 4.5", "input": 3, "output": 15, "cache_write_5m": 3.75, "cache_write_1h": 6, "cache_read": 0.3},
+    {"match": "claude-sonnet-4", "name": "Claude Sonnet 4", "input": 3, "output": 15, "cache_write_5m": 3.75, "cache_write_1h": 6, "cache_read": 0.3},
+    {"match": "claude-haiku-5-5", "name": "Claude Haiku 5.5", "input": 0.1, "output": 0.5, "cache_write_5m": 0.125, "cache_write_1h": 0.2, "cache_read": 0.01, "tiers": [{"above_prompt_tokens": 100000, "input": 0.5, "output": 2.5, "cache_write_5m": 0.625, "cache_write_1h": 1, "cache_read": 0.05}]},
+    {"match": "claude-haiku-4-5", "name": "Claude Haiku 4.5", "input": 1, "output": 5, "cache_write_5m": 1.25, "cache_write_1h": 2, "cache_read": 0.1}
+  ],
+  "modifiers": {"inference_geo": {"us": 1.1}, "service_tier": {"batch": 0.5}, "web_search_per_request": 0.01}
+}

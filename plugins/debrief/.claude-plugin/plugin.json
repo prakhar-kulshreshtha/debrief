@@ -1,0 +1,13 @@
+{
+  "name": "debrief",
+  "version": "0.1.0",
+  "description": "A session flight recorder. After a session ends, writes one HTML report: every tool call with its purpose and result, the final answer, and time, tokens and cost for the main session and each sub-agent.",
+  "author": {
+    "name": "Prakhar Kulshreshtha",
+    "url": "https://github.com/prakhar-kulshreshtha"
+  },
+  "homepage": "https://github.com/prakhar-kulshreshtha/debrief",
+  "repository": "https://github.com/prakhar-kulshreshtha/debrief",
+  "keywords": ["observability", "session-report", "telemetry", "cost", "sub-agents", "headless"],
+  "hooks": "./hooks/claude-hooks.json"
+}

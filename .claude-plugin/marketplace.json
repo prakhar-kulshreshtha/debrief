@@ -1,0 +1,17 @@
+{
+  "name": "debrief",
+  "owner": {
+    "name": "Prakhar Kulshreshtha"
+  },
+  "metadata": {
+    "description": "Debrief: a report of what an agent session did, written after it ends."
+  },
+  "plugins": [
+    {
+      "name": "debrief",
+      "source": "./plugins/debrief",
+      "description": "A session flight recorder: one HTML report per session, with every tool call, the final answer, and time, tokens and cost per agent.",
+      "category": "Developer Tools"
+    }
+  ]
+}

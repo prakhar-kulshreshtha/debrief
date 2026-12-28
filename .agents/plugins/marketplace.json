@@ -1,0 +1,20 @@
+{
+  "name": "debrief",
+  "interface": {
+    "displayName": "Debrief"
+  },
+  "plugins": [
+    {
+      "name": "debrief",
+      "category": "Developer Tools",
+      "policy": {
+        "authentication": "ON_USE",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/debrief",
+        "source": "local"
+      }
+    }
+  ]
+}

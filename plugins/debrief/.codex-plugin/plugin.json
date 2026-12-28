@@ -1,0 +1,27 @@
+{
+  "name": "debrief",
+  "version": "0.1.0",
+  "description": "A session flight recorder. Writes one HTML report per session: every tool call with its purpose and result, the final answer, and time, tokens and cost for the main session and each sub-agent.",
+  "author": {
+    "name": "Prakhar Kulshreshtha",
+    "url": "https://github.com/prakhar-kulshreshtha"
+  },
+  "homepage": "https://github.com/prakhar-kulshreshtha/debrief",
+  "repository": "https://github.com/prakhar-kulshreshtha/debrief",
+  "keywords": ["observability", "session-report", "telemetry", "cost", "sub-agents", "codex"],
+  "skills": "./skills/",
+  "hooks": "./hooks/codex-hooks.json",
+  "interface": {
+    "displayName": "Debrief",
+    "shortDescription": "A report of what a session did, written after it ends.",
+    "longDescription": "Run the debrief skill in any session and a single HTML report is written once it is over: what was asked, each tool call with why it was made and what came back, the final answer, and the time, tokens and cost of the main session and every sub-agent. Built for dispatching headless runs in bulk and skimming the results later.",
+    "developerName": "Prakhar Kulshreshtha",
+    "category": "Developer Tools",
+    "capabilities": ["Code", "Workflow"],
+    "defaultPrompt": [
+      "Run the debrief skill so this session gets a report.",
+      "Build a debrief report for the last session in this directory."
+    ],
+    "websiteURL": "https://github.com/prakhar-kulshreshtha/debrief"
+  }
+}

@@ -1,0 +1,10 @@
+{"as_of": "2026-12-24", "source": "https://example.test/pricing",
+ "models": [{"match": "m-test", "input": 2.0, "output": 10.0,
+             "cache_write_5m": 2.5, "cache_write_1h": 4.0, "cache_read": 0.2,
+             "fast": {"input": 4.0, "output": 20.0},
+             "tiers": [{"above_prompt_tokens": 100000, "input": 5.0, "output": 25.0,
+                        "cache_write_5m": 6.25, "cache_write_1h": 10.0, "cache_read": 0.5}]},
+            {"match": "m-test-mini", "input": 1.0, "output": 5.0,
+             "cache_write_5m": 1.25, "cache_write_1h": 2.0, "cache_read": 0.1}],
+ "modifiers": {"inference_geo": {"us": 1.1}, "service_tier": {"batch": 0.5},
+               "web_search_per_request": 0.01}}
